@@ -4,12 +4,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Application Name
+    | Nama Aplikasi
     |--------------------------------------------------------------------------
     |
-    | This value is the name of your application, which will be used when the
-    | framework needs to place the application's name in a notification or
-    | other UI elements where an application name needs to be displayed.
+    | Nilai ini adalah nama aplikasi Anda, yang akan digunakan ketika framework
+    | perlu menampilkan nama aplikasi di notifikasi atau elemen UI lainnya.
     |
     */
 
@@ -17,12 +16,12 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Application Environment
+    | Lingkungan Aplikasi
     |--------------------------------------------------------------------------
     |
-    | This value determines the "environment" your application is currently
-    | running in. This may determine how you prefer to configure various
-    | services the application utilizes. Set this in your ".env" file.
+    | Nilai ini menentukan "environment" aplikasi Anda saat ini berjalan.
+    | Ini dapat mempengaruhi bagaimana Anda mengkonfigurasi berbagai layanan.
+    | Atur ini di file ".env" Anda.
     |
     */
 
@@ -30,12 +29,12 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Application Debug Mode
+    | Mode Debug Aplikasi
     |--------------------------------------------------------------------------
     |
-    | When your application is in debug mode, detailed error messages with
-    | stack traces will be shown on every error that occurs within your
-    | application. If disabled, a simple generic error page is shown.
+    | Ketika aplikasi Anda dalam mode debug, pesan error detail dengan stack
+    | trace akan ditampilkan pada setiap error yang terjadi. Jika dinonaktifkan,
+    | halaman error generik sederhana akan ditampilkan.
     |
     */
 
@@ -43,12 +42,11 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Application URL
+    | URL Aplikasi
     |--------------------------------------------------------------------------
     |
-    | This URL is used by the console to properly generate URLs when using
-    | the Artisan command line tool. You should set this to the root of
-    | the application so that it's available within Artisan commands.
+    | URL ini digunakan oleh konsol untuk menghasilkan URL dengan benar saat
+    | menggunakan perintah Artisan. Anda harus mengaturnya ke root aplikasi.
     |
     */
 
@@ -56,42 +54,40 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Application Timezone
+    | Zona Waktu Aplikasi
     |--------------------------------------------------------------------------
     |
-    | Here you may specify the default timezone for your application, which
-    | will be used by the PHP date and date-time functions. The timezone
-    | is set to "UTC" by default as it is suitable for most use cases.
-    |
-    */
-
-    'timezone' => 'UTC',
-
-    /*
-    |--------------------------------------------------------------------------
-    | Application Locale Configuration
-    |--------------------------------------------------------------------------
-    |
-    | The application locale determines the default locale that will be used
-    | by Laravel's translation / localization methods. This option can be
-    | set to any locale for which you plan to have translation strings.
+    | Di sini Anda dapat menentukan zona waktu default untuk aplikasi Anda,
+    | yang akan digunakan oleh fungsi date dan date-time PHP.
+    | Ganti ke zona waktu Indonesia, misal: Asia/Jakarta.
     |
     */
 
-    'locale' => env('APP_LOCALE', 'en'),
-
-    'fallback_locale' => env('APP_FALLBACK_LOCALE', 'en'),
-
-    'faker_locale' => env('APP_FAKER_LOCALE', 'en_US'),
+    'timezone' => 'Asia/Jakarta',
 
     /*
     |--------------------------------------------------------------------------
-    | Encryption Key
+    | Konfigurasi Lokal Aplikasi
     |--------------------------------------------------------------------------
     |
-    | This key is utilized by Laravel's encryption services and should be set
-    | to a random, 32 character string to ensure that all encrypted values
-    | are secure. You should do this prior to deploying the application.
+    | Lokal aplikasi menentukan lokal default yang akan digunakan oleh metode
+    | translasi/ lokalisasi Laravel. Ganti ke 'id' untuk Bahasa Indonesia.
+    |
+    */
+
+    'locale' => env('APP_LOCALE', 'id'),
+
+    'fallback_locale' => env('APP_FALLBACK_LOCALE', 'id'),
+
+    'faker_locale' => env('APP_FAKER_LOCALE', 'id_ID'),
+
+    /*
+    |--------------------------------------------------------------------------
+    | Kunci Enkripsi
+    |--------------------------------------------------------------------------
+    |
+    | Kunci ini digunakan oleh layanan enkripsi Laravel dan harus diatur ke
+    | string acak sepanjang 32 karakter agar nilai terenkripsi tetap aman.
     |
     */
 
@@ -107,14 +103,13 @@ return [
 
     /*
     |--------------------------------------------------------------------------
-    | Maintenance Mode Driver
+    | Driver Mode Pemeliharaan
     |--------------------------------------------------------------------------
     |
-    | These configuration options determine the driver used to determine and
-    | manage Laravel's "maintenance mode" status. The "cache" driver will
-    | allow maintenance mode to be controlled across multiple machines.
+    | Opsi konfigurasi ini menentukan driver yang digunakan untuk menentukan dan
+    | mengelola status "mode pemeliharaan" Laravel.
     |
-    | Supported drivers: "file", "cache"
+    | Driver yang didukung: "file", "cache"
     |
     */
 

@@ -144,7 +144,7 @@
                         </button>
                     </div>
                 </form>
-
+{{-- 
                 <!-- Demo Accounts -->
                 <div class="mt-6 pt-6 border-t border-gray-200">
                     <div class="text-center">
@@ -162,7 +162,7 @@
                             </div>
                         </div>
                     </div>
-                </div>
+                </div> --}}
             </div>
 
             <!-- Footer -->
